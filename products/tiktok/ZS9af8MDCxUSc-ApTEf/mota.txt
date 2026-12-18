@@ -1,0 +1,21 @@
+# Product intake — https://vt.tiktok.com/ZS9af8MDCxUSc-ApTEf/
+
+## Verification status
+- TikTok short link has not been verified in this environment.
+- Existing candidate asset folder: `imports/google-drive/DO_CHOI_XIN/1/`.
+- The candidate folder's `mota.txt` describes a cream/off-white Shelby Cobra-style diecast roadster, but references a different TikTok Shop short link (`ZS9ayoUc9Vych-CQSqw`). Do not assume it is the same listing/product until confirmed.
+
+## Confirm before production
+- Product identity/model and whether the candidate assets above belong to this link: PENDING
+- Scale: PENDING
+- Actual dimensions (length × width × height, cm): PENDING — required in Step 04 voiceover and TikTok Shop caption by the skill
+- Material/features from the current listing: PENDING verification
+
+## Candidate visual notes only (not yet approved for this link)
+From the existing images: cream/off-white glossy open-top roadster; round "93" side marking and "XECESS WARE" lettering; side exhaust; silver five-spoke wheels; black roll bar; visible cockpit and windshield. The candidate source notes a hood-opening feature and pull-back function, but these must not be used for this TikTok link until the product match and listing details are confirmed.
+
+## Safety constraints for final creative
+- Do not invent lights, toy sounds, pull-back/RC, or other features.
+- No on-screen text, subtitles, watermark, or background music.
+- Mention real dimensions in Step 04 voiceover and post caption; dimensions are not to be overlaid on the video.
+- Remind the publisher to enable TikTok's AI-generated-content label where applicable.
