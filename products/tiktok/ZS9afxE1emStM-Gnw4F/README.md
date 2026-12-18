@@ -1,14 +1,14 @@
 # TikTok product workspace — Apollo Sun God EVO
 
 - Product ID: `1738768413935175253`
-- Product page: https://www.tiktok.com/view/product/1738768413935175253
-- Seller handle in shared metadata: `dochoixin9201`
-- Status: preliminary research from the supplied share-link title; full listing and photos not independently verified.
+- Product page: https://shop.tiktok.com/vn/pdp/1738768413935175253
+- Shop shown on listing: Icy Pink
+- Status: researched from user-provided page HTML; product images and actual dimensions are still missing.
 
-## Skill-compatible root files
-- `mota.txt` — product facts and unknowns; read before inspecting photos.
-- `research.md` — title-derived findings, confidence limits, and information still needed.
-- `index.html` — research status page, not a publish-ready video plan.
+## Skill-compatible files
+- `mota.txt` — listing facts and unknowns; read before reviewing images.
+- `research.md` — detailed research, caveats, and next steps.
+- `index.html` — product research/status page, not a final video plan.
 - `videos/` — reserved for generated clips.
 
-Add product images (`1.png`–`4.png`) and confirm dimensions, scale, material, and functions before generating the final diecast-video-prompter prompts or voiceover. Do not reuse assets from the separate Shelby Cobra product.
+Before creating final prompts or voiceover, add verified local product photos (`1.png`–`4.png`) and the real dimensions (L × W × H, cm). Avoid using unverified door/pull-back behavior or volatile price claims in final creative. Do not reuse images or specifications from the separate Shelby Cobra product.

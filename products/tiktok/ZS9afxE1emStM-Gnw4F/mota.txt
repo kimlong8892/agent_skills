@@ -1,26 +1,30 @@
 # Product intake — Apollo Sun God EVO
 
-## Source received
-- Product link: https://www.tiktok.com/view/product/1738768413935175253
+## Source
+- Canonical TikTok Shop product page: https://shop.tiktok.com/vn/pdp/1738768413935175253
 - Product ID: 1738768413935175253
-- Seller handle shown in the shared URL: dochoixin9201
-- Shared-link listing title: “Xe đồ chơi kéo lùi Apollo Sun God EVO – mô hình xe đua hợp kim, xe thể thao lắp khuôn đồ chơi cho bé”
-- Evidence level: title/metadata from the user-supplied TikTok share URL only; the full listing and product images are not independently verified.
+- Listing title: Xe đồ chơi kéo lùi Apollo Sun God EVO – mô hình xe đua hợp kim, xe thể thao lắp khuôn đồ chơi cho bé
+- Seller/shop shown on the product page: Icy Pink
+- Evidence: product-page HTML snapshot provided by the user; listing details can change.
 
-## Claims present in the title (not independently verified)
-- Product/model name: Apollo Sun God EVO
-- Described as a pull-back toy car (“kéo lùi”).
-- Described as an alloy model/racing sports car (“mô hình xe đua hợp kim”).
-- The phrase “lắp khuôn” is ambiguous; do not reinterpret it as an assembly feature without listing evidence.
+## Facts in the provided listing snapshot
+- Category: Mô hình & xe đồ chơi.
+- Listing title claims pull-back (“kéo lùi”) and alloy (“hợp kim”). Treat these as seller claims, not independently tested.
+- Specifications show suitable age: 3+.
+- The color selector lists: Tím, Đen, Đỏ, Trắng.
+- A size field appears as “Kích cỡ mô hình: 1”; this is ambiguous and does not establish a scale or actual dimensions.
+- The page shows a sale-price snapshot of 77.641₫ (strikethrough 359.449₫, -78%). Prices/promotions are volatile and should be rechecked before publication.
+- The page shows 83 sold and a 3.8 rating from 4 reviews at the time of the provided snapshot; these are volatile and the review sample is small.
 
-## Unknown — do not invent
-- Scale and actual dimensions (length × width × height, cm).
-- Color, detailed materials, packaging, age recommendation, price, variants.
-- Whether doors/hood/trunk open; wheel material; lights or any electronic functions.
-- Whether pull-back is an actual functioning feature, beyond the title claim.
+## Cautions / not confirmed
+- Actual dimensions (length × width × height, cm): UNKNOWN — required for the Step 04 voiceover and TikTok Shop caption.
+- Scale: UNKNOWN. Do not interpret “Kích cỡ mô hình: 1” as 1:xx.
+- “Lắp khuôn” is ambiguous; do not describe this as an assembly kit without clearer listing evidence.
+- One review mentions the paint finish and difficulty opening a door; this is a single review, not a confirmed product specification. Do not promise opening doors until verified from product images or seller specs.
+- No listing evidence provided for lights, electronic sounds, RC, smoke, or other electronic functions.
+- No listing images have been saved locally yet; the HTML only included external image URLs.
 
-## Skill guardrails
-- Ask for actual dimensions before the Step 04 voiceover and TikTok Shop caption.
-- Do not add lights, electronic sounds, RC, smoke, or other unverified features.
-- No on-screen text/subtitles and no background music in final video.
-- Keep the page and any creative marked as draft until real product photos and listing details are checked.
+## Diecast-video-prompter constraints
+- Ask for actual dimensions before the Step 04 voiceover and size caption.
+- Use only locally supplied/verified product images and listing-backed features.
+- Final video: vertical 9:16, no on-screen text/subtitles, no background music.
