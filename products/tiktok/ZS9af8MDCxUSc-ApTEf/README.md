@@ -10,7 +10,7 @@ This folder follows the `diecast-video-prompter` product-folder convention: prod
 - `mota.txt` — product facts/verification status; read this before reviewing images.
 - `1.png`–`4.png` — candidate reference frames for the four steps.
 - `anh_goc_1.png` — candidate source image.
-- `index.html` — interactive planning page with image zoom, per-step prompt copy, dimension block, and a draft-status warning.
+- `index.html` — interactive planning page with image zoom, per-step copy buttons for image + positive/negative prompt together (plus text-only options), dimension block, and a draft-status warning.
 - `prep-draft.md` — preparation notes and blockers.
 - `videos/` — output location for `1_agnes.mp4`–`4_agnes.mp4` and any final edit.
 
