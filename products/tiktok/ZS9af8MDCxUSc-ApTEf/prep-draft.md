@@ -37,9 +37,9 @@ Vertical 9:16 aspect ratio, lively close-up first-person POV, clean stylish tabl
 text, words, subtitles, watermark, typography, letters, signage, captions, logo, signature, title, credits, labels, interface, UI, headlights on, glowing lights, flashing lights, working lights, electronic toy sounds, toy speaker audio, horn sound, engine rev sound, pullback motor, self-moving, battery powered, background music, BGM, music, songs, blurry hands, mutated fingers, extra fingers, distorted car body, jitter.
 ```
 
-## Blockers for final `index.html` and publish-ready assets
+## Blockers for publish-ready `index.html` and assets
 1. Confirm whether this short link is the same Shelby Cobra shown in `imports/google-drive/DO_CHOI_XIN/1/` (the existing source link is different).
 2. Provide the actual dimensions: length × width × height in cm.
 3. Confirm scale and listing-verified materials/features, especially whether the hood opens and whether pull-back is advertised.
 
-After confirmation, complete the four ~50–60-word voiceover segments, add the exact dimension disclosure to Step 04 and caption, then fill the interactive `index.html` from the skill template. No video-generation API was called for this provisional draft.
+The product folder now has the skill's expected root-level inputs (`mota.txt`, `1.png`–`4.png`, `index.html`) and a `videos/` output directory. `index.html` is an interactive draft, not the finished plan. After confirmation, complete the four ~50–60-word voiceover segments, put the exact dimensions in the Step 04 voiceover and TikTok caption block, and finalize the page. No video-generation API was called for this provisional draft.
