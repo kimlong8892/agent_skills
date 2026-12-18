@@ -1,0 +1,26 @@
+# Product intake — Apollo Sun God EVO
+
+## Source received
+- Product link: https://www.tiktok.com/view/product/1738768413935175253
+- Product ID: 1738768413935175253
+- Seller handle shown in the shared URL: dochoixin9201
+- Shared-link listing title: “Xe đồ chơi kéo lùi Apollo Sun God EVO – mô hình xe đua hợp kim, xe thể thao lắp khuôn đồ chơi cho bé”
+- Evidence level: title/metadata from the user-supplied TikTok share URL only; the full listing and product images are not independently verified.
+
+## Claims present in the title (not independently verified)
+- Product/model name: Apollo Sun God EVO
+- Described as a pull-back toy car (“kéo lùi”).
+- Described as an alloy model/racing sports car (“mô hình xe đua hợp kim”).
+- The phrase “lắp khuôn” is ambiguous; do not reinterpret it as an assembly feature without listing evidence.
+
+## Unknown — do not invent
+- Scale and actual dimensions (length × width × height, cm).
+- Color, detailed materials, packaging, age recommendation, price, variants.
+- Whether doors/hood/trunk open; wheel material; lights or any electronic functions.
+- Whether pull-back is an actual functioning feature, beyond the title claim.
+
+## Skill guardrails
+- Ask for actual dimensions before the Step 04 voiceover and TikTok Shop caption.
+- Do not add lights, electronic sounds, RC, smoke, or other unverified features.
+- No on-screen text/subtitles and no background music in final video.
+- Keep the page and any creative marked as draft until real product photos and listing details are checked.
