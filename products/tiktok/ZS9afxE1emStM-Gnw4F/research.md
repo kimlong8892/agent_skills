@@ -1,33 +1,39 @@
 # Research notes — Apollo Sun God EVO
 
-**Product ID:** `1738768413935175253`
-**Seller handle from share metadata:** `dochoixin9201`
-**Canonical product route:** https://www.tiktok.com/view/product/1738768413935175253
-**Research status:** Partial; based on metadata embedded in the user-supplied share URL, not a direct inspection of the full listing.
+- **Product ID:** `1738768413935175253`
+- **Canonical listing:** https://shop.tiktok.com/vn/pdp/1738768413935175253
+- **Shop shown on listing:** Icy Pink
+- **Source quality:** User-provided TikTok Shop page HTML snapshot; not an independent live-page recheck.
 
-## Findings from the supplied URL
+## Verified in the supplied snapshot
 
-The share metadata contains the listing title:
+- Listing title: “Xe đồ chơi kéo lùi Apollo Sun God EVO – mô hình xe đua hợp kim, xe thể thao lắp khuôn đồ chơi cho bé”.
+- Product category shown: Mô hình & xe đồ chơi.
+- Listed claims: pull-back (“kéo lùi”) and alloy (“hợp kim”). These are seller claims, not independently tested.
+- Specification fields show suitable age 3+ and material “Hợp kim”.
+- Color variants shown: Tím, Đen, Đỏ, Trắng.
+- “Kích cỡ mô hình: 1” is present, but is not a usable scale or actual measurement.
+- Snapshot price: 77.641₫, with 359.449₫ shown as the struck-through original price and a 78% promotion. This can change; recheck before mentioning.
+- Snapshot sales/reviews: 83 sold, 3.8/5 from 4 reviews. Small sample and volatile counters.
+- Seller shop rating shown: 4.1/5.
 
-> Xe đồ chơi kéo lùi Apollo Sun God EVO – mô hình xe đua hợp kim, xe thể thao lắp khuôn đồ chơi cho bé
+## Quality signal
 
-From that title only, the supported notes are:
-- The named model is Apollo Sun God EVO.
-- The title claims “kéo lùi” (pull-back).
-- The title describes an alloy model/racing sports car.
-- “Lắp khuôn” is ambiguous. It is not safe to claim the product is a build/assembly kit without clearer listing text.
+One of the four reviews is 2/5 and says the paint finish was poor and opening a door was difficult. This is one customer's report, not a verified universal defect or feature. It suggests checking paint quality and any opening parts carefully in the actual product photos/sample before scripting them as selling points. Do not claim doors open based on this review alone.
 
-The URL also embeds a thumbnail reference, but no image file was supplied or retrieved here. No dimensions, scale, colors, accessory details, or price were present in the title metadata.
+## Ambiguities and missing facts
 
-## Not independently verified
+- No actual dimensions (length × width × height, cm); required before Step 04 voiceover and the TikTok Shop size caption.
+- Scale is unknown. Do not infer a scale from “Kích cỡ mô hình: 1”.
+- “Lắp khuôn” is unclear in the title; don't call it an assembly/build kit without clearer listing text.
+- No evidence in the supplied text for lights, electronic sounds, RC, smoke, or battery features.
+- The source HTML referenced listing images, but no local image files were provided or imported. Need four clean product views (and ideally the original photo) before creating product-specific image-to-video prompts.
 
-The full TikTok product page could not be opened from this environment. Therefore the seller’s description, variant-specific specs, current price, reviews, and product photos have not been checked. Treat the pull-back and alloy wording as listing-title claims, not tested facts. Do not reuse images or specs from the separate Shelby Cobra product folder.
+## Recommended next steps
 
-## Needed to complete the diecast-video-prompter plan
+1. Upload the product photos or screenshots from the listing's gallery/specification section.
+2. Ask the seller or check the physical package for exact L × W × H in cm and scale.
+3. Verify whether pull-back works and whether any doors/hood actually open before including those actions.
+4. Keep the final creative strictly faithful to the selected color variant; variants shown were purple, black, red, and white.
 
-1. Upload the listing/product photos (preferably four clean views plus the original image).
-2. Confirm scale and actual dimensions: length × width × height in cm.
-3. Share the listing specification text or screenshots that confirm materials and functions (especially pull-back, opening parts, lights, or sounds).
-4. Clarify what “lắp khuôn” means in this listing if it is intended as a product feature.
-
-Until these are supplied, keep the product page in draft status and do not generate final feature-specific prompts or voiceover.
+The full supplied HTML was not copied into this repository. Only product-related listing facts were extracted; unrelated account, session, and analytics data were omitted.
