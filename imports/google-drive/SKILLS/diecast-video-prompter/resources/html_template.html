@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{PRODUCT_NAME}} - Kế Hoạch & Prompt Video (9:16)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0a0c10;
+      --bg-surface: #12161f;
+      --bg-card: rgba(22, 27, 38, 0.85);
+      --bg-code: #0b0f17;
+      --border-color: rgba(255, 255, 255, 0.08);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent-cyan: #38bdf8;
+      --accent-blue: #2563eb;
+      --accent-green: #10b981;
+      --radius-lg: 16px;
+      --radius-md: 10px;
+      --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: radial-gradient(circle at 10% 20%, #151c2c 0%, var(--bg-primary) 70%);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 24px;
+      min-height: 100vh;
+    }
+    .container { max-width: 1100px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.7), rgba(15, 23, 42, 0.9));
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      margin-bottom: 28px;
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-card);
+      position: relative;
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, #38bdf8, #818cf8, #f43f5e);
+    }
+    .badge-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .badge {
+      font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
+      padding: 5px 12px; border-radius: 9999px;
+      background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); color: var(--accent-cyan);
+    }
+    h1 { font-size: 1.85rem; font-weight: 800; margin-bottom: 8px; }
+    .header-desc { color: var(--text-muted); font-size: 0.95rem; }
+    .steps-container { display: flex; flex-direction: column; gap: 28px; }
+    .step-card {
+      background: var(--bg-card); border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card);
+    }
+    .step-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 24px; background: rgba(15, 23, 42, 0.8); border-bottom: 1px solid var(--border-color);
+    }
+    .step-title-wrap { display: flex; align-items: center; gap: 14px; }
+    .step-number {
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+      color: #fff; font-weight: 800; width: 38px; height: 38px;
+      display: flex; align-items: center; justify-content: center; border-radius: 10px;
+    }
+    .step-title { font-size: 1.15rem; font-weight: 700; color: #fff; }
+    .step-time {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;
+      color: var(--accent-cyan); background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3); padding: 4px 10px; border-radius: 6px;
+    }
+    .step-body { padding: 24px; display: grid; grid-template-columns: 260px 1fr; gap: 24px; }
+    @media (max-width: 860px) { .step-body { grid-template-columns: 1fr; } }
+    .img-preview-box {
+      background: rgba(0, 0, 0, 0.3); border: 1px dashed rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-md); padding: 12px; text-align: center;
+    }
+    .img-preview-box img {
+      width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;
+    }
+    .content-box { display: flex; flex-direction: column; gap: 18px; }
+    .block-group {
+      background: var(--bg-code); border: 1px solid var(--border-color);
+      border-radius: var(--radius-md); padding: 16px;
+    }
+    .block-group-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .block-title { font-size: 0.85rem; font-weight: 700; }
+    .block-title.voice { color: #f59e0b; }
+    .block-title.prompt { color: var(--accent-cyan); }
+    .block-title.negative { color: #f87171; }
+    .btn-copy {
+      background: rgba(255, 255, 255, 0.07); color: var(--text-main);
+      border: 1px solid rgba(255, 255, 255, 0.15); padding: 6px 12px;
+      border-radius: 6px; font-size: 0.75rem; font-weight: 600; cursor: pointer;
+    }
+    .btn-copy:hover { background: rgba(56, 189, 248, 0.2); border-color: var(--accent-cyan); }
+    .btn-copy.copied { background: rgba(16, 185, 129, 0.25); border-color: var(--accent-green); color: #6ee7b7; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn-copy-all { background: rgba(56, 189, 248, 0.16); border-color: rgba(56, 189, 248, 0.45); color: #7dd3fc; font-weight: 700; }
+    .btn-copy-all:hover { background: rgba(56, 189, 248, 0.3); border-color: var(--accent-cyan); color: #fff; }
+    .prompt-divider { margin: 12px 0 10px; border: none; border-top: 1px dashed rgba(255, 255, 255, 0.12); }
+    .code-text {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.86rem;
+      color: #e2e8f0; white-space: pre-wrap; word-break: break-word;
+    }
+    #toast {
+      position: fixed; bottom: 24px; right: 24px; background: #1e293b; color: #fff;
+      border: 1px solid rgba(56, 189, 248, 0.4); padding: 12px 20px; border-radius: 8px;
+      opacity: 0; transform: translateY(100px); transition: all 0.25s ease; z-index: 9999;
+    }
+    #toast.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="badge-bar">
+      <span class="badge">📹 9:16 Vertical</span>
+      <span class="badge">⏱️ 4 Steps x 15s (60s)</span>
+      <span class="badge">✋ Tactile ASMR</span>
+      <span class="badge">🔇 Không Nhạc Nền (No BGM)</span>
+      <span class="badge">🚫 Không Ghi Text Lên Video</span>
+    </div>
+    <h1>{{PRODUCT_NAME}}</h1>
+    <p class="header-desc">{{PRODUCT_DESCRIPTION}}</p>
+  </header>
+  <div class="steps-container">
+    <!-- STEPS LOOP -->
+    {{STEPS_CONTENT}}
+  </div>
+</div>
+<div id="toast">✅ Đã sao chép!</div>
+<script type="235a2dc08797e3ffc314243a-text/javascript">
+  function copyText(btn, id) {
+    const text = document.getElementById(id).innerText;
+    navigator.clipboard.writeText(text).then(() => {
+      const orig = btn.innerText;
+      btn.innerText = "✓ Đã chép!";
+      btn.classList.add("copied");
+      const t = document.getElementById("toast");
+      t.classList.add("show");
+      setTimeout(() => {
+        btn.innerText = orig;
+        btn.classList.remove("copied");
+        t.classList.remove("show");
+      }, 1800);
+    });
+  }
+
+  function copyCombo(btn, promptId, negId) {
+    const promptText = document.getElementById(promptId).innerText;
+    const negText = document.getElementById(negId).innerText;
+    const combo = `Prompt:\n${promptText}\n\nNegative Prompt:\n${negText}`;
+    navigator.clipboard.writeText(combo).then(() => {
+      const orig = btn.innerText;
+      btn.innerText = "✓ Đã chép cả 2!";
+      btn.classList.add("copied");
+      const t = document.getElementById("toast");
+      t.classList.add("show");
+      setTimeout(() => {
+        btn.innerText = orig;
+        btn.classList.remove("copied");
+        t.classList.remove("show");
+      }, 1800);
+    });
+  }
+</script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="235a2dc08797e3ffc314243a-|49" defer></script></body>
+</html>

@@ -1,0 +1,50 @@
+# mota.txt — Thông tin sản phẩm (nguồn sự thật chính cho skill diecast-video-prompter)
+
+## Tên sản phẩm (theo tiêu đề TikTok Shop)
+Xe mô hình Shelby Cobra kiểu cổ điển, khung chi tiết mở được, xe kéo lại, đồ sưu tầm quà tặng cho người yêu thích sở thích
+
+## Nguồn
+- Link sản phẩm TikTok Shop: https://vt.tiktok.com/ZS9ayoUc9Vych-CQSqw/
+- Product ID TikTok Shop: 1737647122044257775
+- Shop: dochoixin9201
+
+## Dòng xe / Model
+- Shelby Cobra (roadster mui trần kiểu cổ điển, dáng Shelby Cobra 427)
+- Phong cách: xe cổ điển / classic roadster
+
+## Thông số đã xác nhận
+- Tỉ lệ: CHƯA XÁC NHẬN (cần người dùng cung cấp — có thể là 1:24 hoặc 1:32, chưa có căn cứ)
+- Kích thước thực tế (Dài × Rộng × Cao, cm): CHƯA XÁC NHẬN — BẮT BUỘC hỏi người dùng trước khi làm voiceover Step 04 và caption TikTok Shop
+- Chất liệu: kim loại đúc (diecast) kết hợp nhựa, lốp cao su — theo hình ảnh và mô tả người bán
+
+## Tính năng người bán CÔNG BỐ (được phép đưa vào kịch bản)
+- "Khung chi tiết mở được": nắp capo (hood) mở lên được — nhìn rõ trong ảnh sản phẩm
+- "Xe kéo lại": có chức năng kéo lại / pull-back (bánh xe đàn hồi tự chạy khi kéo lùi) — theo mô tả người bán
+
+## Tính năng KHÔNG được tự chế (không có căn cứ)
+- KHÔNG đèn phát sáng (headlights/taillights on, LED)
+- KHÔNG âm thanh đồ chơi (còi bíp bíp, nhạc, động cơ điện tử, loa trong xe)
+- KHÔNG điều khiển từ xa (RC), KHÔNG phun khói, KHÔNG pin điện tử
+
+## Đặc điểm nhìn thấy trên ảnh sản phẩm (anh_goc_1.png)
+- Màu sơn: kem / trắng ngà (cream / off-white), nước sơn bóng
+- Mui trần (convertible / roadster), có kính chắn gió trong
+- Cửa hông mở được (door cut line thấy rõ), có bảng số tròn "93" và chữ "XECESS WARE" trên hông xe
+- Ống xả mạ chrome đặt dọc bên hông (side exhaust) — chi tiết đặc trưng Shelby Cobra
+- Vành/lazang 5 chấu màu xám bạc, lốp cao su màu đen
+- Khung cuộn bảo vệ sau ghế (roll bar) màu đen, ghế thể thao + vô lăng trong khoang lái
+- Nắp capo mở kiểu mở ngược (forward-opening hood) — ảnh cho thấy capo đang mở
+- Đèn pha tròn, lưới tản nhiệt nhỏ ở mũi xe
+
+## Nguồn ảnh 1.png–4.png
+- 1.png: toàn cảnh — crop từ anh_goc_1.png (1000×1000, tải từ link TikTok Shop)
+- 2.png: cận trước/mũi + capo — crop từ anh_goc_1.png
+- 3.png: cận giữa/thân + bảng số 93 + ống xả — crop từ anh_goc_1.png
+- 4.png: cận sau/đuôi + bánh sau — crop từ anh_goc_1.png
+- ⚠️ Link TikTok Shop chỉ trả được 1 ảnh cover khi truy cập tự động (trang chặn vùng/captcha). Nên thay 1.png–4.png bằng ảnh thật khác góc nếu có.
+
+## Ghi chú cho Agent
+- TUYỆT ĐỐI KHÔNG ghi text lên video (không chữ, không phụ đề, không banner)
+- Không dùng nhạc nền (no BGM), chỉ voiceover + ASMR xúc giác
+- Bắt buộc công bố kích thước thực tế D×R×C (cm) ở voiceover Step 04 + caption TikTok Shop
+- Bắt buộc nhắc bật nhãn "Nội dung do AI tạo" khi đăng TikTok Shop

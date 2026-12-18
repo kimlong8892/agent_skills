@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xe Mô Hình Shelby Cobra Cổ Điển — XECESS WARE 93 - Kế Hoạch & Prompt Video (9:16)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0a0c10;
+      --bg-surface: #12161f;
+      --bg-card: rgba(22, 27, 38, 0.85);
+      --bg-code: #0b0f17;
+      --border-color: rgba(255, 255, 255, 0.08);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent-cyan: #38bdf8;
+      --accent-blue: #2563eb;
+      --accent-green: #10b981;
+      --radius-lg: 16px;
+      --radius-md: 10px;
+      --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: radial-gradient(circle at 10% 20%, #151c2c 0%, var(--bg-primary) 70%);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 24px;
+      min-height: 100vh;
+    }
+    .container { max-width: 1100px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.7), rgba(15, 23, 42, 0.9));
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      margin-bottom: 28px;
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-card);
+      position: relative;
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, #38bdf8, #818cf8, #f43f5e);
+    }
+    .badge-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .badge {
+      font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
+      padding: 5px 12px; border-radius: 9999px;
+      background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); color: var(--accent-cyan);
+    }
+    h1 { font-size: 1.85rem; font-weight: 800; margin-bottom: 8px; }
+    .header-desc { color: var(--text-muted); font-size: 0.95rem; }
+    .steps-container { display: flex; flex-direction: column; gap: 28px; }
+    .step-card {
+      background: var(--bg-card); border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card);
+    }
+    .step-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 24px; background: rgba(15, 23, 42, 0.8); border-bottom: 1px solid var(--border-color);
+    }
+    .step-title-wrap { display: flex; align-items: center; gap: 14px; }
+    .step-number {
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+      color: #fff; font-weight: 800; width: 38px; height: 38px;
+      display: flex; align-items: center; justify-content: center; border-radius: 10px;
+    }
+    .step-title { font-size: 1.15rem; font-weight: 700; color: #fff; }
+    .step-time {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;
+      color: var(--accent-cyan); background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3); padding: 4px 10px; border-radius: 6px;
+    }
+    .step-body { padding: 24px; display: grid; grid-template-columns: 260px 1fr; gap: 24px; }
+    @media (max-width: 860px) { .step-body { grid-template-columns: 1fr; } }
+    .img-preview-box {
+      background: rgba(0, 0, 0, 0.3); border: 1px dashed rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-md); padding: 12px; text-align: center;
+    }
+    .img-preview-box img {
+      width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;
+    }
+    .content-box { display: flex; flex-direction: column; gap: 18px; }
+    .block-group {
+      background: var(--bg-code); border: 1px solid var(--border-color);
+      border-radius: var(--radius-md); padding: 16px;
+    }
+    .block-group-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .block-title { font-size: 0.85rem; font-weight: 700; }
+    .block-title.voice { color: #f59e0b; }
+    .block-title.prompt { color: var(--accent-cyan); }
+    .block-title.negative { color: #f87171; }
+    .btn-copy {
+      background: rgba(255, 255, 255, 0.07); color: var(--text-main);
+      border: 1px solid rgba(255, 255, 255, 0.15); padding: 6px 12px;
+      border-radius: 6px; font-size: 0.75rem; font-weight: 600; cursor: pointer;
+    }
+    .btn-copy:hover { background: rgba(56, 189, 248, 0.2); border-color: var(--accent-cyan); }
+    .btn-copy.copied { background: rgba(16, 185, 129, 0.25); border-color: var(--accent-green); color: #6ee7b7; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn-copy-all { background: rgba(56, 189, 248, 0.16); border-color: rgba(56, 189, 248, 0.45); color: #7dd3fc; font-weight: 700; }
+    .btn-copy-all:hover { background: rgba(56, 189, 248, 0.3); border-color: var(--accent-cyan); color: #fff; }
+    .prompt-divider { margin: 12px 0 10px; border: none; border-top: 1px dashed rgba(255, 255, 255, 0.12); }
+    .code-text {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.86rem;
+      color: #e2e8f0; white-space: pre-wrap; word-break: break-word;
+    }
+    #toast {
+      position: fixed; bottom: 24px; right: 24px; background: #1e293b; color: #fff;
+      border: 1px solid rgba(56, 189, 248, 0.4); padding: 12px 20px; border-radius: 8px;
+      opacity: 0; transform: translateY(100px); transition: all 0.25s ease; z-index: 9999;
+    }
+    #toast.show { opacity: 1; transform: translateY(0); }
+
+    .voiceover-full-block {
+      background: var(--bg-card); border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow-card);
+    }
+    .dimension-box {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(234, 88, 12, 0.12));
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      border-radius: var(--radius-md);
+      padding: 14px 16px; margin: 12px 0 16px;
+    }
+    .dimension-box .dim-title { font-size: 0.8rem; font-weight: 800; color: #fbbf24; text-transform: uppercase; letter-spacing: .4px; }
+    .dimension-box .dim-value { font-size: 1.35rem; font-weight: 800; color: #fde68a; margin: 6px 0; font-family: 'JetBrains Mono', monospace; }
+    .dimension-box .dim-note { font-size: 0.8rem; color: #fcd34d; opacity: .95; line-height: 1.5; }
+    .img-preview-box img { cursor: zoom-in; }
+    .sfx-line { font-size: 0.82rem; color: #fca5a5; margin-top: 10px; }
+    #lightbox {
+      position: fixed; inset: 0; background: rgba(2, 6, 23, 0.92);
+      display: none; align-items: center; justify-content: center; z-index: 10000; cursor: zoom-out;
+    }
+    #lightbox.open { display: flex; }
+    #lightbox img { max-width: 92vw; max-height: 92vh; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,.8); }
+
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="badge-bar">
+      <span class="badge">📹 9:16 Vertical</span>
+      <span class="badge">⏱️ 4 Steps x 15s (60s)</span>
+      <span class="badge">✋ Tactile ASMR</span>
+      <span class="badge">🔇 Không Nhạc Nền (No BGM)</span>
+      <span class="badge">🚫 Không Ghi Text Lên Video</span>
+    </div>
+    <h1>Xe Mô Hình Shelby Cobra Cổ Điển — XECESS WARE 93</h1>
+    <p class="header-desc">Roadster mui trần phong cách Shelby Cobra 427: sơn kem bóng, nắp capo mở ngược lộ khoang máy, ống xả chrome bên hông, bảng số 93, vành 5 chấu, khung cuộn sau ghế. Xe kéo lại (pull-back) theo công bố người bán. Video dọc 9:16 — 4 bước × 15 giây = 60 giây, chỉ voiceover + ASMR xúc giác, KHÔNG nhạc nền, KHÔNG chữ trên video.</p>
+  </header>
+  <div class="steps-container">
+    <!-- STEPS LOOP -->
+        <section class="voiceover-full-block">
+      <div class="block-group-header">
+        <span class="block-title voice">🎙️ Toàn Bộ Lời Thoại ElevenLabs (60 giây)</span>
+        <div class="btn-group">
+          <button class="btn-copy btn-copy-all" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'vo-full')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Sao chép toàn bộ 60s</button>
+        </div>
+      </div>
+      <div class="dimension-box">
+        <div class="dim-title">📏 Kích thước sản phẩm (thực tế)</div>
+        <div class="dim-value">CHƯA CÓ — cần bổ sung (Dài × Rộng × Cao, cm)</div>
+        <div class="dim-note">Dùng để dán vào <b>mô tả bài đăng TikTok Shop</b> và đọc trong voiceover <b>Step 04</b> — <b>TUYỆT ĐỐI KHÔNG ghi text lên video</b>.</div>
+        <div class="btn-group" style="margin-top:10px">
+          <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyPlain(this, " 📐 Kích thước thực tế: [D] × [R] × [C] cm")" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Sao chép Caption TikTok Shop</button>
+        </div>
+      </div>
+      <div class="code-text" id="vo-full">STEP 1 (00:00 - 00:15):
+[chuckles] Ê mấy ông, mới rước con Shelby Cobra này về mà ví tiền lại lung lay rồi nè. [playfully] Cầm lên là thấy đầm tay liền, kim loại đúc nguyên khối nặng trịch, gõ nhẹ lên thân xe nghe cái “cốp” đã tai ghê. [impressed] Mui trần cổ điển mà nước sơn bóng như gương, nhìn một cái là ghiền ngay.
+
+STEP 2 (00:15 - 00:30):
+[curious] Khoan đã, để tui mở nắp capo cho mấy ông coi nha… [gasps] Ủa mở ngược kiểu cổ điển luôn, cưng không chịu được! [excited] Bên trong chi tiết máy nhỏ xíu mà làm tới từng chi tiết, ngó kỹ là đứng hình luôn á. [impressed] Đúng chuẩn dân chơi mô hình có tâm.
+
+STEP 3 (00:30 - 00:45):
+[playfully] Rồi liếc qua bên hông nè: bảng số 93 với chữ XECESS WARE, cặp ống xả mạ chrome nằm dọc thân xe. [laughs] Cái này đúng là đặc sản của Cobra nha. [whispers] Vành 5 chấu, lốp cao su mềm, còn có khung cuộn sau ghế với vô lăng, ghế thể thao bên trong nữa. [impressed] Ngắm hoài không chán thiệt chứ.
+
+STEP 4 (00:45 - 01:00):
+[excited] Đặt xuống bàn, kéo nhẹ ra sau rồi thả tay là em nó lăn bon bon trên mặt bàn luôn, mượt lắm nha. [chuckles] Kích thước thực tế là [D] × [R] × [C] centimet, nhỏ gọn mà đặt bàn làm việc hay kệ trưng bày là hết nước chấm. [confidently] Ai mê xe cổ thì bấm giỏ hàng rước em nó về liền nha!</div>
+    </section>
+
+    <section class="step-card">
+      <div class="step-header">
+        <div class="step-title-wrap">
+          <div class="step-number">1</div>
+          <div class="step-title">The Fun Hook &amp; Weight — Khoe hàng &amp; cảm giác đầm tay</div>
+        </div>
+        <div class="step-time">00:00 - 00:15</div>
+      </div>
+      <div class="step-body">
+        <div class="img-preview-box">
+          <img src="1.png" alt="Reference ảnh Step 1" onclick="if (!window.__cfRLUnblockHandlers) return false; openLightbox(this.src)" data-cf-modified-942213a91dfc6b8f0fe47269-="">
+          <div class="header-desc" style="font-size:.78rem">Ảnh tham chiếu: <b>1.png</b> (bấm để phóng to)</div>
+        </div>
+        <div class="content-box">
+          <div class="block-group">
+            <div class="block-group-header">
+              <span class="block-title voice">🎙️ Lời thoại ElevenLabs — Step 1</span>
+              <div class="btn-group">
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'vo-1')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Chép lời thoại</button>
+              </div>
+            </div>
+            <div class="code-text" id="vo-1">[chuckles] Ê mấy ông, mới rước con Shelby Cobra này về mà ví tiền lại lung lay rồi nè. [playfully] Cầm lên là thấy đầm tay liền, kim loại đúc nguyên khối nặng trịch, gõ nhẹ lên thân xe nghe cái “cốp” đã tai ghê. [impressed] Mui trần cổ điển mà nước sơn bóng như gương, nhìn một cái là ghiền ngay.</div>
+            <div class="sfx-line">🔊 ASMR SFX: metal tapping on alloy body (2 nhịp), tiếng kim loại trầm khi nhấc xe, lòng bàn tay siết nhẹ</div>
+          </div>
+          <div class="block-group">
+            <div class="block-group-header">
+              <span class="block-title prompt">🎬 Prompt + Negative (Combo)</span>
+              <div class="btn-group">
+                <button class="btn-copy btn-copy-all" onclick="if (!window.__cfRLUnblockHandlers) return false; copyCombo(this, 'pos-1', 'neg-1')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Sao chép chung</button>
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'pos-1')" data-cf-modified-942213a91dfc6b8f0fe47269-="">Chép Prompt</button>
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'neg-1')" data-cf-modified-942213a91dfc6b8f0fe47269-="">Chép Negative</button>
+              </div>
+            </div>
+            <div class="code-text" id="pos-1">Vertical 9:16 aspect ratio, lively close-up POV shot, playful macro tracking. Two clean human hands pick up a diecast alloy Shelby Cobra classic roadster model car in glossy cream off-white paint from a clean stylish studio tabletop, tilting and wiggling it playfully like showing off a new treasure, one index finger playfully double-tapping the alloy body with a cheeky rhythm, then the car bounces slightly in the palm to show its solid weight. Sleek studio rim lighting, soft reflections on the glossy paint, a tiny circular number 93 decal and side chrome exhaust visible on the body. Expressive human hands with natural skin texture, cheerful collector energy — natural and lively, never stiff or robotic. Static collectible diecast model with headlights off, taillights off, no electronic lights, no toy sounds, tactile ASMR sound effects, pure foley, no background music, no BGM, clean footage without text or subtitles, no on-screen text, no words, no watermark, 8k resolution, photorealistic, 24fps, cinematic product showcase.</div>
+            <hr class="prompt-divider">
+            <div class="block-title negative" style="margin-bottom:8px">⛔ Negative Prompt</div>
+            <div class="code-text" id="neg-1">blurry hands, mutated fingers, extra fingers, distorted car body, plastic toy look, jitter, flickering, headlights on, glowing lights, flashing lights, working lights, illuminated LEDs, electronic toy sounds, toy speaker audio, horn sound, engine rev sound, remote control, battery powered, electronic motor, background music, BGM, music, songs, text, subtitles, words, typography, letters, signage, captions, logo, signature, title, credits, labels, interface, UI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step-card">
+      <div class="step-header">
+        <div class="step-title-wrap">
+          <div class="step-number">2</div>
+          <div class="step-title">Playful Mechanical Reveal — Mở nắp capo, soi khoang máy</div>
+        </div>
+        <div class="step-time">00:15 - 00:30</div>
+      </div>
+      <div class="step-body">
+        <div class="img-preview-box">
+          <img src="2.png" alt="Reference ảnh Step 2" onclick="if (!window.__cfRLUnblockHandlers) return false; openLightbox(this.src)" data-cf-modified-942213a91dfc6b8f0fe47269-="">
+          <div class="header-desc" style="font-size:.78rem">Ảnh tham chiếu: <b>2.png</b> (bấm để phóng to)</div>
+        </div>
+        <div class="content-box">
+          <div class="block-group">
+            <div class="block-group-header">
+              <span class="block-title voice">🎙️ Lời thoại ElevenLabs — Step 2</span>
+              <div class="btn-group">
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'vo-2')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Chép lời thoại</button>
+              </div>
+            </div>
+            <div class="code-text" id="vo-2">[curious] Khoan đã, để tui mở nắp capo cho mấy ông coi nha… [gasps] Ủa mở ngược kiểu cổ điển luôn, cưng không chịu được! [excited] Bên trong chi tiết máy nhỏ xíu mà làm tới từng chi tiết, ngó kỹ là đứng hình luôn á. [impressed] Đúng chuẩn dân chơi mô hình có tâm.</div>
+            <div class="sfx-line">🔊 ASMR SFX: crisp hood click, tiếng bản lề kim loại nhẹ, ngón tay chỉ vào khoang máy</div>
+          </div>
+          <div class="block-group">
+            <div class="block-group-header">
+              <span class="block-title prompt">🎬 Prompt + Negative (Combo)</span>
+              <div class="btn-group">
+                <button class="btn-copy btn-copy-all" onclick="if (!window.__cfRLUnblockHandlers) return false; copyCombo(this, 'pos-2', 'neg-2')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Sao chép chung</button>
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'pos-2')" data-cf-modified-942213a91dfc6b8f0fe47269-="">Chép Prompt</button>
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'neg-2')" data-cf-modified-942213a91dfc6b8f0fe47269-="">Chép Negative</button>
+              </div>
+            </div>
+            <div class="code-text" id="pos-2">Vertical 9:16 aspect ratio, playful macro tracking shot. A person's hand with natural fingers gently flips open the forward-hinged alloy hood of the cream diecast Shelby Cobra roadster model car with a crisp mechanical click; the camera pushes in close as an index finger playfully points at the tiny detailed engine bay inside, then the hand tilts the car slightly closer to the lens like showing a friend a hidden treasure. Sleek studio rim lighting, dramatic shadows on the metallic edges, glossy cream paint, clean stylish studio tabletop. Expressive human hands, natural and lively motion, never stiff or robotic. Static collectible diecast model with headlights off, taillights off, no electronic lights, no toy sounds, tactile ASMR sound effects, pure foley, no background music, no BGM, clean footage without text or subtitles, no on-screen text, no words, no watermark, 8k resolution, photorealistic, 24fps, cinematic product showcase.</div>
+            <hr class="prompt-divider">
+            <div class="block-title negative" style="margin-bottom:8px">⛔ Negative Prompt</div>
+            <div class="code-text" id="neg-2">blurry hands, mutated fingers, extra fingers, distorted car body, morphing hood, plastic toy look, jitter, flickering, headlights on, glowing lights, flashing lights, working lights, illuminated LEDs, electronic toy sounds, toy speaker audio, horn sound, engine rev sound, remote control, battery powered, electronic motor, background music, BGM, music, songs, text, subtitles, words, typography, letters, signage, captions, logo, signature, title, credits, labels, interface, UI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step-card">
+      <div class="step-header">
+        <div class="step-title-wrap">
+          <div class="step-number">3</div>
+          <div class="step-title">Show-Off Details &amp; Flex — Xoay ngắm hông xe, ống xả, vành, nội thất</div>
+        </div>
+        <div class="step-time">00:30 - 00:45</div>
+      </div>
+      <div class="step-body">
+        <div class="img-preview-box">
+          <img src="3.png" alt="Reference ảnh Step 3" onclick="if (!window.__cfRLUnblockHandlers) return false; openLightbox(this.src)" data-cf-modified-942213a91dfc6b8f0fe47269-="">
+          <div class="header-desc" style="font-size:.78rem">Ảnh tham chiếu: <b>3.png</b> (bấm để phóng to)</div>
+        </div>
+        <div class="content-box">
+          <div class="block-group">
+            <div class="block-group-header">
+              <span class="block-title voice">🎙️ Lời thoại ElevenLabs — Step 3</span>
+              <div class="btn-group">
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'vo-3')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Chép lời thoại</button>
+              </div>
+            </div>
+            <div class="code-text" id="vo-3">[playfully] Rồi liếc qua bên hông nè: bảng số 93 với chữ XECESS WARE, cặp ống xả mạ chrome nằm dọc thân xe. [laughs] Cái này đúng là đặc sản của Cobra nha. [whispers] Vành 5 chấu, lốp cao su mềm, còn có khung cuộn sau ghế với vô lăng, ghế thể thao bên trong nữa. [impressed] Ngắm hoài không chán thiệt chứ.</div>
+            <div class="sfx-line">🔊 ASMR SFX: ngón tay lướt nhẹ trên ống xả chrome, tiếng lốp cao su ma sát nhẹ, tiếng nhựa/kim loại lách cách khi xoay xe</div>
+          </div>
+          <div class="block-group">
+            <div class="block-group-header">
+              <span class="block-title prompt">🎬 Prompt + Negative (Combo)</span>
+              <div class="btn-group">
+                <button class="btn-copy btn-copy-all" onclick="if (!window.__cfRLUnblockHandlers) return false; copyCombo(this, 'pos-3', 'neg-3')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Sao chép chung</button>
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'pos-3')" data-cf-modified-942213a91dfc6b8f0fe47269-="">Chép Prompt</button>
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'neg-3')" data-cf-modified-942213a91dfc6b8f0fe47269-="">Chép Negative</button>
+              </div>
+            </div>
+            <div class="code-text" id="pos-3">Vertical 9:16 aspect ratio, elegant macro tracking shot. Two hands smoothly rotate and angle the cream diecast Shelby Cobra roadster model car with flair to show off its side profile; an index finger playfully traces the chrome side exhaust pipe and the round number 93 decal, then lightly grazes the 5-spoke silver wheel and soft rubber tire with a soft touch. The car rotates to reveal the black roll bar behind the seat, the tiny steering wheel and bucket seats inside the open cockpit, close enough to see crisp miniature details. Sleek studio rim lighting, glossy cream paint reflections, clean stylish studio tabletop. Expressive human hands, natural and lively motion, never stiff or robotic. Static collectible diecast model with headlights off, taillights off, no electronic lights, no toy sounds, tactile ASMR sound effects, pure foley, no background music, no BGM, clean footage without text or subtitles, no on-screen text, no words, no watermark, 8k resolution, photorealistic, 24fps, cinematic product showcase.</div>
+            <hr class="prompt-divider">
+            <div class="block-title negative" style="margin-bottom:8px">⛔ Negative Prompt</div>
+            <div class="code-text" id="neg-3">blurry hands, mutated fingers, extra fingers, distorted car body, warped wheels, plastic toy look, jitter, flickering, headlights on, taillights glowing, glowing lights, flashing lights, working lights, illuminated LEDs, electronic toy sounds, toy speaker audio, horn sound, engine rev sound, remote control, battery powered, electronic motor, background music, BGM, music, songs, text, subtitles, words, typography, letters, signage, captions, logo, signature, title, credits, labels, interface, UI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step-card">
+      <div class="step-header">
+        <div class="step-title-wrap">
+          <div class="step-number">4</div>
+          <div class="step-title">Fun Glide, Size &amp; Witty CTA — Kéo lại lăn bon bon + kích thước + giỏ hàng</div>
+        </div>
+        <div class="step-time">00:45 - 01:00</div>
+      </div>
+      <div class="step-body">
+        <div class="img-preview-box">
+          <img src="4.png" alt="Reference ảnh Step 4" onclick="if (!window.__cfRLUnblockHandlers) return false; openLightbox(this.src)" data-cf-modified-942213a91dfc6b8f0fe47269-="">
+          <div class="header-desc" style="font-size:.78rem">Ảnh tham chiếu: <b>4.png</b> (bấm để phóng to)</div>
+        </div>
+        <div class="content-box">
+          <div class="block-group">
+            <div class="block-group-header">
+              <span class="block-title voice">🎙️ Lời thoại ElevenLabs — Step 4</span>
+              <div class="btn-group">
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'vo-4')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Chép lời thoại</button>
+              </div>
+            </div>
+            <div class="code-text" id="vo-4">[excited] Đặt xuống bàn, kéo nhẹ ra sau rồi thả tay là em nó lăn bon bon trên mặt bàn luôn, mượt lắm nha. [chuckles] Kích thước thực tế là [D] × [R] × [C] centimet, nhỏ gọn mà đặt bàn làm việc hay kệ trưng bày là hết nước chấm. [confidently] Ai mê xe cổ thì bấm giỏ hàng rước em nó về liền nha!</div>
+            <div class="sfx-line">🔊 ASMR SFX: tiếng đặt xe xuống bàn 'cộp' nhẹ, lốp cao su lăn trên mặt bàn, tiếng kéo lò xo cót nhẹ</div>
+          </div>
+          <div class="block-group">
+            <div class="block-group-header">
+              <span class="block-title prompt">🎬 Prompt + Negative (Combo)</span>
+              <div class="btn-group">
+                <button class="btn-copy btn-copy-all" onclick="if (!window.__cfRLUnblockHandlers) return false; copyCombo(this, 'pos-4', 'neg-4')" data-cf-modified-942213a91dfc6b8f0fe47269-="">📋 Sao chép chung</button>
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'pos-4')" data-cf-modified-942213a91dfc6b8f0fe47269-="">Chép Prompt</button>
+                <button class="btn-copy" onclick="if (!window.__cfRLUnblockHandlers) return false; copyText(this, 'neg-4')" data-cf-modified-942213a91dfc6b8f0fe47269-="">Chép Negative</button>
+              </div>
+            </div>
+            <div class="code-text" id="pos-4">Vertical 9:16 aspect ratio, macro eye-level shot. Two hands gently set the cream diecast Shelby Cobra roadster model car down onto a sleek reflective studio tabletop, an index finger softly pulls the car backward a short distance and releases it, the built-in pull-back spring sends the model gliding forward smoothly across the tabletop on its rubber tires; the car rolls to a graceful stop at a dynamic three-quarter hero angle while the open palm stays beside it to show true scale. Sleek studio rim lighting, subtle reflection on the table, glossy cream paint. Expressive human hands, natural and lively motion, never stiff or robotic. Static collectible diecast model with headlights off, taillights off, no electronic lights, no toy sounds, no battery, tactile ASMR sound effects, pure foley, no background music, no BGM, clean footage without text or subtitles, no on-screen text, no words, no watermark, 8k resolution, photorealistic, 24fps, cinematic product showcase.</div>
+            <hr class="prompt-divider">
+            <div class="block-title negative" style="margin-bottom:8px">⛔ Negative Prompt</div>
+            <div class="code-text" id="neg-4">blurry hands, mutated fingers, extra fingers, distorted car body, warped wheels, bouncing car, unnatural sliding, plastic toy look, jitter, flickering, headlights on, taillights glowing, glowing lights, flashing lights, working lights, illuminated LEDs, electronic toy sounds, toy speaker audio, horn sound, engine rev sound, remote control, battery powered, electronic motor, background music, BGM, music, songs, text, subtitles, words, typography, letters, signage, captions, logo, signature, title, credits, labels, interface, UI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<div id="lightbox"><img src="" alt="preview"></div>
+<div id="toast">✅ Đã sao chép!</div>
+<script type="942213a91dfc6b8f0fe47269-text/javascript">
+  function copyText(btn, id) {
+    const text = document.getElementById(id).innerText;
+    navigator.clipboard.writeText(text).then(() => {
+      const orig = btn.innerText;
+      btn.innerText = "✓ Đã chép!";
+      btn.classList.add("copied");
+      const t = document.getElementById("toast");
+      t.classList.add("show");
+      setTimeout(() => {
+        btn.innerText = orig;
+        btn.classList.remove("copied");
+        t.classList.remove("show");
+      }, 1800);
+    });
+  }
+
+  function copyCombo(btn, promptId, negId) {
+    const promptText = document.getElementById(promptId).innerText;
+    const negText = document.getElementById(negId).innerText;
+    const combo = `Prompt:\n${promptText}\n\nNegative Prompt:\n${negText}`;
+    navigator.clipboard.writeText(combo).then(() => {
+      const orig = btn.innerText;
+      btn.innerText = "✓ Đã chép cả 2!";
+      btn.classList.add("copied");
+      const t = document.getElementById("toast");
+      t.classList.add("show");
+      setTimeout(() => {
+        btn.innerText = orig;
+        btn.classList.remove("copied");
+        t.classList.remove("show");
+      }, 1800);
+    });
+  }
+</script>
+<script type="942213a91dfc6b8f0fe47269-text/javascript">
+
+  function copyPlain(btn, text) {
+    navigator.clipboard.writeText(text).then(() => {
+      const orig = btn.innerText;
+      btn.innerText = "✓ Đã chép!";
+      btn.classList.add("copied");
+      const t = document.getElementById("toast");
+      if (t) t.classList.add("show");
+      setTimeout(() => { btn.innerText = orig; btn.classList.remove("copied"); if (t) t.classList.remove("show"); }, 1800);
+    });
+  }
+  function openLightbox(src) {
+    const lb = document.getElementById("lightbox");
+    lb.querySelector("img").src = src;
+    lb.classList.add("open");
+  }
+  document.addEventListener("DOMContentLoaded", () => {
+    const lb = document.getElementById("lightbox");
+    if (lb) lb.addEventListener("click", () => lb.classList.remove("open"));
+  });
+
+</script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="942213a91dfc6b8f0fe47269-|49" defer></script></body>
+</html>
