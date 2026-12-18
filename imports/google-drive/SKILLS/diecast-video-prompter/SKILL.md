@@ -101,6 +101,8 @@ Write high-fidelity, lively yet cinematic English prompts tailored for tools lik
 ### 4. Package into Interactive `index.html`
 Create a standalone `index.html` file inside the product directory (e.g., `26/index.html`):
 - **Gộp chung Positive Prompt & Negative Prompt vào 1 khối duy nhất (Combo Block)**: Hiển thị liền mạch để người dùng dễ quan sát. Cung cấp nút **"📋 Sao chép chung"** (copy cả 2 cùng lúc theo định dạng `Prompt:\n...\n\nNegative Prompt:\n...`) cùng với các nút chép riêng lẻ (`Chép Prompt`, `Chép Negative`).
+- **Nút chép cả ảnh và prompt cho từng bước**: Mỗi step phải hiển thị đúng ảnh tham chiếu đang dùng cho step đó và có nút **"📋 Sao chép ảnh + Prompt + Negative"**. Một lần bấm phải ghi cả ảnh tham chiếu dưới MIME `image/png` và cặp Positive/Negative Prompt dưới MIME `text/plain` vào cùng clipboard item, ví dụ `navigator.clipboard.write([new ClipboardItem({'image/png': pngBlob, 'text/plain': new Blob([comboText], {type: 'text/plain'})})])`. Dùng đường dẫn ảnh tương đối của trang sản phẩm. Chạy trên HTTPS (GitHub Pages hỗ trợ); nếu trình duyệt/permission không hỗ trợ ghi cả hai định dạng, hiện thông báo lỗi rõ ràng — **không im lặng chỉ chép mỗi ảnh hoặc mỗi prompt**.
+- Vẫn giữ các nút chép prompt-only, negative-only và prompt+negative dạng text-only để tương thích nơi nhận không hỗ trợ clipboard đa định dạng. Hiển thị trạng thái sau khi chép thành công/thất bại.
 - Embed reference images using relative paths with click-to-zoom (lightbox).
 - Cung cấp nút sao chép trọn bộ 60s lời thoại ElevenLabs ở đầu trang để tiện tạo 1 file audio duy nhất.
 - Apply high-contrast dark theme styling with responsive layout.
